@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:13:14.850691+00:00",
+ "generated": "2026-11-30T00:19:07.331428+00:00",
  "drops": [
   {
    "id": "manual:magic-x-star-wars-universes-beyond-release:2026-11-13",
@@ -381,36 +381,6 @@
     "set:nauctis"
    ],
    "buy_url": "https://www.universetcg.com/products/magic-the-gathering-nauctis-the-sunken-realm-secret-lair-gift-and-special-bundle"
-  },
-  {
-   "id": "pokeguardian:3456480",
-   "game": "Pokemon",
-   "title": "Pok\u00e9mon TCG: Mega Evolution \u2014 Flowing Fists Revealed",
-   "url": "https://www.pokeguardian.com/3456480_pokemon-tcg-mega-evolution-flowing-fists-revealed",
-   "source": "PokeGuardian",
-   "kind": "news",
-   "start": null,
-   "day": "2026-11-19",
-   "price": null,
-   "note": "Are you ready for a fist??",
-   "premium": false,
-   "tags": [],
-   "buy_url": null
-  },
-  {
-   "id": "pokeguardian:3457013",
-   "game": "Pokemon",
-   "title": "Ultra PRO Pokemon Mega Evolution - Flowing Fists Card Binders Revealed",
-   "url": "https://www.pokeguardian.com/3457013_ultra-pro-pokemon-mega-evolution-flowing-fists-card-binders-revealed",
-   "source": "PokeGuardian",
-   "kind": "news",
-   "start": null,
-   "day": "2026-11-19",
-   "price": null,
-   "note": "Mega Portfolios for Mega Pokemon",
-   "premium": false,
-   "tags": [],
-   "buy_url": null
   },
   {
    "id": "pokeguardian:3457722",
