@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:46:02.537740+00:00",
+ "generated": "2026-12-01T10:17:23.781436+00:00",
  "drops": [
   {
    "id": "manual:magic-x-star-wars-universes-beyond-release:2026-11-13",
@@ -383,36 +383,6 @@
    "buy_url": "https://www.universetcg.com/products/magic-the-gathering-nauctis-the-sunken-realm-secret-lair-gift-and-special-bundle"
   },
   {
-   "id": "pokeguardian:3457722",
-   "game": "Pokemon",
-   "title": "Pokemon Card Game Card Illustration Figure Collection:  30th CELEBRATION Revealed",
-   "url": "https://www.pokeguardian.com/3457722_pokemon-card-game-card-illustration-figure-collection-30th-celebration-revealed",
-   "source": "PokeGuardian",
-   "kind": "news",
-   "start": null,
-   "day": "2026-11-20",
-   "price": null,
-   "note": "Will you collect all 13?",
-   "premium": false,
-   "tags": [],
-   "buy_url": null
-  },
-  {
-   "id": "pokeguardian:3457698",
-   "game": "Pokemon",
-   "title": "Pokemon Card Game November 2026 Merchandise Revealed",
-   "url": "https://www.pokeguardian.com/3457698_pokemon-card-game-november-2026-merchandise-revealed",
-   "source": "PokeGuardian",
-   "kind": "news",
-   "start": null,
-   "day": "2026-11-20",
-   "price": null,
-   "note": "The Pokemon Card Game Merchandise line-up for November 2026 has been revealed.",
-   "premium": false,
-   "tags": [],
-   "buy_url": null
-  },
-  {
    "id": "shopify:www.universetcg.com:11843641737557",
    "game": "Magic",
    "title": "Magic: The Gathering \u2013 Secret Lair x Dune: The Balance of Power (Non-Foil)",
@@ -474,6 +444,30 @@
    "premium": true,
    "tags": [],
    "buy_url": "https://p-bandai.com/us/hotdeals/op18"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11763053789525",
+   "game": "Magic",
+   "title": "Magic: The Gathering Teenage Mutant Ninja Turtles Collector Booster Display",
+   "url": "https://www.universetcg.com/products/magic-the-gathering-teenage-mutant-ninja-turtles-collector-booster-display-english",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-11-30",
+   "price": "$160.00",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "autoupload-product",
+    "collector-booster",
+    "English",
+    "game:magic-the-gathering",
+    "Language:English",
+    "Magic",
+    "Magic Sealed",
+    "magic-the-gathering"
+   ],
+   "buy_url": "https://www.universetcg.com/products/magic-the-gathering-teenage-mutant-ninja-turtles-collector-booster-display-english"
   },
   {
    "id": "onepiece:sleeve047.html",
