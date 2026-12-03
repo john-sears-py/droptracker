@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:02:28.287593+00:00",
+ "generated": "2026-12-03T10:16:17.878720+00:00",
  "drops": [
   {
    "id": "manual:magic-x-star-wars-universes-beyond-release:2026-11-13",
@@ -468,6 +468,21 @@
     "magic-the-gathering"
    ],
    "buy_url": "https://www.universetcg.com/products/magic-the-gathering-teenage-mutant-ninja-turtles-collector-booster-display-english"
+  },
+  {
+   "id": "pokeguardian:3474913",
+   "game": "Pokemon",
+   "title": "Heroic Charge Tin revealed",
+   "url": "https://www.pokeguardian.com/3474913_heroic-charge-tin-revealed",
+   "source": "PokeGuardian",
+   "kind": "news",
+   "start": null,
+   "day": "2026-12-02",
+   "price": null,
+   "note": "Happy Charge or Angry Charge?",
+   "premium": false,
+   "tags": [],
+   "buy_url": null
   },
   {
    "id": "onepiece:sleeve047.html",
