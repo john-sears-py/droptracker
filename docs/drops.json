@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:58:15.399680+00:00",
+ "generated": "2026-12-04T22:58:48.116778+00:00",
  "drops": [
   {
    "id": "manual:magic-x-star-wars-universes-beyond-release:2026-11-13",
@@ -480,6 +480,21 @@
    "day": "2026-12-02",
    "price": null,
    "note": "Happy Charge or Angry Charge?",
+   "premium": false,
+   "tags": [],
+   "buy_url": null
+  },
+  {
+   "id": "pokeguardian:3478341",
+   "game": "Pokemon",
+   "title": "Pokemon Card Game December 2026 Merchandise Revealed",
+   "url": "https://www.pokeguardian.com/3478341_pokemon-card-game-december-2026-merchandise-revealed",
+   "source": "PokeGuardian",
+   "kind": "news",
+   "start": null,
+   "day": "2026-12-04",
+   "price": null,
+   "note": "The Pokemon Card Game Merchandise line-up for December 2026 has been revealed.",
    "premium": false,
    "tags": [],
    "buy_url": null
