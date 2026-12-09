@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:12:41.945652+00:00",
+ "generated": "2026-12-09T18:59:03.813510+00:00",
  "drops": [
   {
    "id": "shopify:www.universetcg.com:11843641737557",
@@ -117,6 +117,78 @@
    "premium": false,
    "tags": [],
    "buy_url": null
+  },
+  {
+   "id": "shopify:www.universetcg.com:11885592281429",
+   "game": "One Piece",
+   "title": "Naruto Card Game Beginners Deck [ST-01] (Pre-order)",
+   "url": "https://www.universetcg.com/products/naruto-card-game-beginners-deck-st-01-pre-order-english",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-09",
+   "price": "$24.90",
+   "note": "open",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "beginners-deck",
+    "Language:English",
+    "naruto-card-game",
+    "pre-order",
+    "preorder",
+    "sealed-product",
+    "ST-01"
+   ],
+   "buy_url": "https://www.universetcg.com/products/naruto-card-game-beginners-deck-st-01-pre-order-english"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11885592314197",
+   "game": "One Piece",
+   "title": "Naruto Card Game Beginners Deck [ST-02] (Pre-order)",
+   "url": "https://www.universetcg.com/products/naruto-card-game-beginners-deck-st-02-pre-order-english",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-09",
+   "price": "$24.90",
+   "note": "open",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "beginners-deck",
+    "Language:English",
+    "naruto-card-game",
+    "pre-order",
+    "preorder",
+    "sealed-product",
+    "ST-02"
+   ],
+   "buy_url": "https://www.universetcg.com/products/naruto-card-game-beginners-deck-st-02-pre-order-english"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11885592346965",
+   "game": "One Piece",
+   "title": "Naruto Card Game Beginners Deck [ST-03] (Pre-order)",
+   "url": "https://www.universetcg.com/products/naruto-card-game-beginners-deck-st-03-pre-order-english",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-09",
+   "price": "$24.90",
+   "note": "open",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "beginners-deck",
+    "Language:English",
+    "naruto-card-game",
+    "pre-order",
+    "preorder",
+    "sealed-product",
+    "ST-03"
+   ],
+   "buy_url": "https://www.universetcg.com/products/naruto-card-game-beginners-deck-st-03-pre-order-english"
   },
   {
    "id": "onepiece:sleeve047.html",
