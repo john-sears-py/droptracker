@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T18:59:03.813510+00:00",
+ "generated": "2026-12-10T08:04:16.470173+00:00",
  "drops": [
   {
    "id": "shopify:www.universetcg.com:11843641737557",
@@ -189,6 +189,21 @@
     "ST-03"
    ],
    "buy_url": "https://www.universetcg.com/products/naruto-card-game-beginners-deck-st-03-pre-order-english"
+  },
+  {
+   "id": "rss:Bandai Namco US Shops:50c9c1b1f2be",
+   "game": "One Piece",
+   "title": "ONE PIECE CARD GAME Official Shop and Gashapon Stand Opening December 11, 2026 at Mall of Georgia!",
+   "url": "https://shop.bandainamco-am.com/one-piece-card-game-official-shop-and-gashapon-stand-opening-december-16-2026-at-mall-of-georgia/",
+   "source": "Bandai Namco US Shops",
+   "kind": "news",
+   "start": null,
+   "day": "2026-12-10",
+   "price": null,
+   "note": "",
+   "premium": false,
+   "tags": [],
+   "buy_url": null
   },
   {
    "id": "onepiece:sleeve047.html",
