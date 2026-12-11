@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:04:16.470173+00:00",
+ "generated": "2026-12-11T01:34:40.618415+00:00",
  "drops": [
   {
    "id": "shopify:www.universetcg.com:11843641737557",
@@ -204,6 +204,54 @@
    "premium": false,
    "tags": [],
    "buy_url": null
+  },
+  {
+   "id": "shopify:www.universetcg.com:11887886532949",
+   "game": "One Piece",
+   "title": "One Piece Card Game Illustration Box Vol.11 (IB-11)",
+   "url": "https://www.universetcg.com/products/one-piece-card-game-illustration-box-vol-11-ib-11-english",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-10",
+   "price": "$49.90",
+   "note": "open",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "English",
+    "ib-11",
+    "illustration-box",
+    "Language:English",
+    "One Piece",
+    "one-piece-card-game",
+    "one-piece-english"
+   ],
+   "buy_url": "https://www.universetcg.com/products/one-piece-card-game-illustration-box-vol-11-ib-11-english"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11887886860629",
+   "game": "One Piece",
+   "title": "One Piece Card Game Illustration Box Vol.12 (IB-12)",
+   "url": "https://www.universetcg.com/products/one-piece-card-game-illustration-box-vol-12-ib-12-english",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-10",
+   "price": "$49.90",
+   "note": "open",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "English",
+    "ib-12",
+    "illustration-box",
+    "Language:English",
+    "One Piece",
+    "one-piece-card-game",
+    "one-piece-english"
+   ],
+   "buy_url": "https://www.universetcg.com/products/one-piece-card-game-illustration-box-vol-12-ib-12-english"
   },
   {
    "id": "onepiece:sleeve047.html",
