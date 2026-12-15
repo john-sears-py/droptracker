@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11843641737557@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [Magic] Magic: The Gathering – Secret Lair x Dune: The B
  alance of Power (Non-Foil) ($70.00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11843641934165@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [Magic] Magic: The Gathering – Secret Lair x Dune: The D
  eserts of Arrakis (Non-Foil) ($70.00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -48,7 +48,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pbandai:op18@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:LOTTERY [One Piece] [Premium Bandai] Chance to Buy: ONE PIECE CARD 
  GAME -THE DOMINANCE OF GOD- [OP-18] Booster Box
 DESCRIPTION:Premium Bandai lottery: enter anytime in the window (odds are t
@@ -69,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11763053789525@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [Magic] Magic: The Gathering Teenage Mutant Ninja Turtles 
  Collector Booster Display ($160.00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -88,21 +88,8 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pokeguardian:3478341@droptracker
-DTSTAMP:20261214T214917Z
-SUMMARY:NEWS [Pokemon] Pokemon Card Game December 2026 Merchandise Revealed
-DESCRIPTION:The Pokemon Card Game Merchandise line-up for December 2026 has
-  been revealed.\nSource: PokeGuardian\nhttps://www.pokeguardian.com/347834
- 1_pokemon-card-game-december-2026-merchandise-revealed
-URL:https://www.pokeguardian.com/3478341_pokemon-card-game-december-2026-me
- rchandise-revealed
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11885592281429@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [One Piece] Naruto Card Game Beginners Deck [ST-01] (Pre-o
  rder) ($24.90)
 DESCRIPTION:open\nSource: Universe TCG\nhttps://www.universetcg.com/product
@@ -121,7 +108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11885592314197@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [One Piece] Naruto Card Game Beginners Deck [ST-02] (Pre-o
  rder) ($24.90)
 DESCRIPTION:open\nSource: Universe TCG\nhttps://www.universetcg.com/product
@@ -140,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11885592346965@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [One Piece] Naruto Card Game Beginners Deck [ST-03] (Pre-o
  rder) ($24.90)
 DESCRIPTION:open\nSource: Universe TCG\nhttps://www.universetcg.com/product
@@ -159,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rss:Bandai Namco US Shops:50c9c1b1f2be@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:NEWS [One Piece] ONE PIECE CARD GAME Official Shop and Gashapon Sta
  nd Opening December 11\, 2026 at Mall of Georgia!
 DESCRIPTION:Source: Bandai Namco US Shops\nhttps://shop.bandainamco-am.com/
@@ -173,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11887886532949@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [One Piece] One Piece Card Game Illustration Box Vol.11 (I
  B-11) ($49.90)
 DESCRIPTION:open\nSource: Universe TCG\nhttps://www.universetcg.com/product
@@ -192,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11887886860629@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [One Piece] One Piece Card Game Illustration Box Vol.12 (I
  B-12) ($49.90)
 DESCRIPTION:open\nSource: Universe TCG\nhttps://www.universetcg.com/product
@@ -211,7 +198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:tierzerogames.com:9156640243735@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [Riftbound] Riftbound: The Reckoning Set 7 Booster Box Pre
  -Order ($119.95)
 DESCRIPTION:open\nSource: TierZero Games\nhttps://tierzerogames.com/product
@@ -230,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:tierzerogames.com:9156661510167@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [Riftbound] Riftbound: The Reckoning Set 7 Sealed Case (6x
   Booster Boxes) Pre-Order ($629.95)
 DESCRIPTION:open\nSource: TierZero Games\nhttps://tierzerogames.com/product
@@ -249,7 +236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:tierzerogames.com:9156640374807@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [Riftbound] Riftbound: The Reckoning Set 7 Shyvana Champio
  n Deck Pre-Order ($20.95)
 DESCRIPTION:open\nSource: TierZero Games\nhttps://tierzerogames.com/product
@@ -268,7 +255,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:tierzerogames.com:9156662427671@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [Riftbound] Riftbound: The Reckoning Set 7 Vault Bundle Pr
  e-Order ($34.95)
 DESCRIPTION:open\nSource: TierZero Games\nhttps://tierzerogames.com/product
@@ -287,7 +274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:tierzerogames.com:9156640342039@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:PREORDER [Riftbound] Riftbound: The Reckoning Set 7 Vayne Champion 
  Deck Pre-Order ($20.95)
 DESCRIPTION:open\nSource: TierZero Games\nhttps://tierzerogames.com/product
@@ -305,8 +292,147 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:shopify:www.universetcg.com:11910745784661@droptracker
+DTSTAMP:20261215T155047Z
+SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists 3-Pack Blister ($18.
+ 00)
+DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
+ G\nhttps://www.universetcg.com/products/pokemon-tcg-flowing-fists-3-pack-b
+ lister
+URL:https://www.universetcg.com/products/pokemon-tcg-flowing-fists-3-pack-b
+ lister
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PREORDER [Pokemon] Pokémon TCG: Flowing Fists 3-Pack Blister (
+ $18.00)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify:www.universetcg.com:11910745719125@droptracker
+DTSTAMP:20261215T155047Z
+SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Booster Bundle (6 pa
+ cks) ($35.00)
+DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
+ G\nhttps://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-
+ bundle
+URL:https://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-
+ bundle
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Booster Bundle (
+ 6 packs) ($35.00)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify:www.universetcg.com:11910745588053@droptracker
+DTSTAMP:20261215T155047Z
+SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Booster Display (36 
+ packs) ($216.00)
+DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
+ G\nhttps://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-
+ display-36-packs
+URL:https://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-
+ display-36-packs
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Booster Display 
+ (36 packs) ($216.00)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify:www.universetcg.com:11910745850197@droptracker
+DTSTAMP:20261215T155047Z
+SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Booster Pack ($6.00)
+DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
+ G\nhttps://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-
+ pack
+URL:https://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-
+ pack
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Booster Pack ($6
+ .00)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify:www.universetcg.com:11910744998229@droptracker
+DTSTAMP:20261215T155047Z
+SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Elite Trainer Box ($
+ 65.00)
+DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
+ G\nhttps://www.universetcg.com/products/pokemon-tcg-flowing-fists-elite-tr
+ ainer-box
+URL:https://www.universetcg.com/products/pokemon-tcg-flowing-fists-elite-tr
+ ainer-box
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Elite Trainer Bo
+ x ($65.00)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify:www.universetcg.com:11910746079573@droptracker
+DTSTAMP:20261215T155047Z
+SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Sleeved Booster ($6.
+ 00)
+DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
+ G\nhttps://www.universetcg.com/products/pokemon-tcg-flowing-fists-sleeved-
+ booster
+URL:https://www.universetcg.com/products/pokemon-tcg-flowing-fists-sleeved-
+ booster
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Sleeved Booster 
+ ($6.00)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify:www.universetcg.com:11910746177877@droptracker
+DTSTAMP:20261215T155047Z
+SUMMARY:PREORDER [Pokemon] Pokémon TCG: Mega Greninja ex League Battle Dec
+ k ($40.00)
+DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
+ G\nhttps://www.universetcg.com/products/pokemon-tcg-mega-greninja-ex-leagu
+ e-battle-deck
+URL:https://www.universetcg.com/products/pokemon-tcg-mega-greninja-ex-leagu
+ e-battle-deck
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PREORDER [Pokemon] Pokémon TCG: Mega Greninja ex League Battle
+  Deck ($40.00)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:onepiece:sleeve047.html@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:RELEASE [One Piece] OFFICIAL CARD SLEEVES 17 (USD $10.00)
 DESCRIPTION:delivers December 18\, 2026\nSource: onepiece-cardgame.com\nhtt
  ps://en.onepiece-cardgame.com/products/sleeve047.html
@@ -322,7 +448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:st38.html@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:RELEASE [One Piece] STARTER DECK -Baroque Works-  [ST-38] (USD $16.
  99)
 DESCRIPTION:delivers December 18\, 2026\nSource: onepiece-cardgame.com\nhtt
@@ -340,7 +466,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:st37.html@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:RELEASE [One Piece] STARTER DECK -The Desert Princess and the Pirat
  es- [ST-37] (MSRP)
 DESCRIPTION:delivers December 18\, 2026\nSource: onepiece-cardgame.com\nhtt
@@ -358,7 +484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:riot:january-merch-store-update:opens@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:LOTTERY [Riftbound] Riot drawing sign-up opens: January Merch Store
   Update
 DESCRIPTION:Sign-up closes 2027-01-08\; drawing starts 2026-01-11\; winners
@@ -378,7 +504,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:riot:january-merch-store-update:closes@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:LOTTERY [Riftbound] LAST DAY to sign up: January Merch Store Update
 DESCRIPTION:Source: playriftbound.com\nhttps://playriftbound.com/en-us/news
  /announcements/january-merch-store-update
@@ -396,7 +522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:eb06.html@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:RELEASE [One Piece] EXTRA BOOSTER -EAST BLUE- [EB-06] (USD $4.99 pe
  r pack)
 DESCRIPTION:delivers January 29\, 2027 *Tournament Legal after 7 days.\nSou
@@ -415,7 +541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:op19.html@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:RELEASE [One Piece] BOOSTER PACK -COME IN\, WORLD- [OP-19] (USD $4.
  99 per pack)
 DESCRIPTION:delivers March 5\, 2027\nSource: onepiece-cardgame.com\nhttps:/
@@ -433,7 +559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:peb01.html@droptracker
-DTSTAMP:20261214T214917Z
+DTSTAMP:20261215T155047Z
 SUMMARY:RELEASE [One Piece] PREMIUM EXTRA BOOSTER -THE DRAWING OF YOUR DREA
  MS- [PEB-01] (USD $7.99 per pack)
 DESCRIPTION:delivers April 23\, 2027 *Tournament Legal after 7 days.\nSourc

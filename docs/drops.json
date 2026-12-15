@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:49:17.089361+00:00",
+ "generated": "2026-12-15T15:50:47.728425+00:00",
  "drops": [
   {
    "id": "shopify:www.universetcg.com:11843641737557",
@@ -87,21 +87,6 @@
     "magic-the-gathering"
    ],
    "buy_url": "https://www.universetcg.com/products/magic-the-gathering-teenage-mutant-ninja-turtles-collector-booster-display-english"
-  },
-  {
-   "id": "pokeguardian:3478341",
-   "game": "Pokemon",
-   "title": "Pokemon Card Game December 2026 Merchandise Revealed",
-   "url": "https://www.pokeguardian.com/3478341_pokemon-card-game-december-2026-merchandise-revealed",
-   "source": "PokeGuardian",
-   "kind": "news",
-   "start": null,
-   "day": "2026-12-04",
-   "price": null,
-   "note": "The Pokemon Card Game Merchandise line-up for December 2026 has been revealed.",
-   "premium": false,
-   "tags": [],
-   "buy_url": null
   },
   {
    "id": "shopify:www.universetcg.com:11885592281429",
@@ -357,6 +342,174 @@
     "TCG"
    ],
    "buy_url": "https://tierzerogames.com/products/riftbound-the-reckoning-set-7-vayne-champion-deck-pre-order"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11910745784661",
+   "game": "Pokemon",
+   "title": "Pok\u00e9mon TCG: Flowing Fists 3-Pack Blister",
+   "url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-3-pack-blister",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-15",
+   "price": "$18.00",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "3-pack-blister",
+    "blister-pack",
+    "february-2027",
+    "Flowing Fists",
+    "Language:English",
+    "Language:Spanish",
+    "mega-evolution",
+    "new-release"
+   ],
+   "buy_url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-3-pack-blister"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11910745719125",
+   "game": "Pokemon",
+   "title": "Pok\u00e9mon TCG: Flowing Fists Booster Bundle (6 packs)",
+   "url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-bundle",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-15",
+   "price": "$35.00",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "booster-bundle",
+    "bundle",
+    "february-2027",
+    "Flowing Fists",
+    "Language:English",
+    "Language:Spanish",
+    "mega-evolution",
+    "new-release"
+   ],
+   "buy_url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-bundle"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11910745588053",
+   "game": "Pokemon",
+   "title": "Pok\u00e9mon TCG: Flowing Fists Booster Display (36 packs)",
+   "url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-display-36-packs",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-15",
+   "price": "$216.00",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "booster-box",
+    "booster-display",
+    "february-2027",
+    "Flowing Fists",
+    "Language:English",
+    "Language:Spanish",
+    "mega-evolution",
+    "new-release"
+   ],
+   "buy_url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-display-36-packs"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11910745850197",
+   "game": "Pokemon",
+   "title": "Pok\u00e9mon TCG: Flowing Fists Booster Pack",
+   "url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-pack",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-15",
+   "price": "$6.00",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "booster-pack",
+    "february-2027",
+    "Flowing Fists",
+    "Language:English",
+    "Language:Spanish",
+    "mega-evolution",
+    "new-release",
+    "Pokemon"
+   ],
+   "buy_url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-pack"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11910744998229",
+   "game": "Pokemon",
+   "title": "Pok\u00e9mon TCG: Flowing Fists Elite Trainer Box",
+   "url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-elite-trainer-box",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-15",
+   "price": "$65.00",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "elite-trainer-box",
+    "etb",
+    "february-2027",
+    "Flowing Fists",
+    "Language:English",
+    "Language:Spanish",
+    "mega-evolution",
+    "new-release"
+   ],
+   "buy_url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-elite-trainer-box"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11910746079573",
+   "game": "Pokemon",
+   "title": "Pok\u00e9mon TCG: Flowing Fists Sleeved Booster",
+   "url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-sleeved-booster",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-15",
+   "price": "$6.00",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "booster-pack",
+    "february-2027",
+    "Flowing Fists",
+    "Language:English",
+    "Language:Spanish",
+    "mega-evolution",
+    "new-release",
+    "Pokemon"
+   ],
+   "buy_url": "https://www.universetcg.com/products/pokemon-tcg-flowing-fists-sleeved-booster"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11910746177877",
+   "game": "Pokemon",
+   "title": "Pok\u00e9mon TCG: Mega Greninja ex League Battle Deck",
+   "url": "https://www.universetcg.com/products/pokemon-tcg-mega-greninja-ex-league-battle-deck",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-15",
+   "price": "$40.00",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "Battle Deck",
+    "Greninja",
+    "january-2027",
+    "Language:English",
+    "Language:Spanish",
+    "League Battle Deck",
+    "Mega Greninja ex",
+    "mega-evolution"
+   ],
+   "buy_url": "https://www.universetcg.com/products/pokemon-tcg-mega-greninja-ex-league-battle-deck"
   },
   {
    "id": "onepiece:sleeve047.html",
