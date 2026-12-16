@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:33:23.267728+00:00",
+ "generated": "2026-12-16T18:19:01.423398+00:00",
  "drops": [
   {
    "id": "pbandai:op18",
@@ -50,7 +50,7 @@
    "start": null,
    "day": "2026-12-09",
    "price": "$24.90",
-   "note": "open",
+   "note": "listed, not purchasable yet (or sold out)",
    "premium": false,
    "tags": [
     "bandai",
