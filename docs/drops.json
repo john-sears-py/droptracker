@@ -1,54 +1,6 @@
 {
- "generated": "2026-12-15T15:50:47.728425+00:00",
+ "generated": "2026-12-16T07:33:23.267728+00:00",
  "drops": [
-  {
-   "id": "shopify:www.universetcg.com:11843641737557",
-   "game": "Magic",
-   "title": "Magic: The Gathering \u2013 Secret Lair x Dune: The Balance of Power (Non-Foil)",
-   "url": "https://www.universetcg.com/products/magic-the-gathering-secret-lair-x-dune-the-balance-of-power-non-foil-english",
-   "source": "Universe TCG",
-   "kind": "preorder",
-   "start": null,
-   "day": "2026-11-24",
-   "price": "$70.00",
-   "note": "listed, not purchasable yet (or sold out)",
-   "premium": false,
-   "tags": [
-    "Dune",
-    "Language:English",
-    "Magic",
-    "Magic: The Gathering",
-    "preorder",
-    "preventa-cerrada",
-    "Secret Lair",
-    "status:pre-order"
-   ],
-   "buy_url": "https://www.universetcg.com/products/magic-the-gathering-secret-lair-x-dune-the-balance-of-power-non-foil-english"
-  },
-  {
-   "id": "shopify:www.universetcg.com:11843641934165",
-   "game": "Magic",
-   "title": "Magic: The Gathering \u2013 Secret Lair x Dune: The Deserts of Arrakis (Non-Foil)",
-   "url": "https://www.universetcg.com/products/magic-the-gathering-secret-lair-x-dune-the-deserts-of-arrakis-non-foil-english",
-   "source": "Universe TCG",
-   "kind": "preorder",
-   "start": null,
-   "day": "2026-11-24",
-   "price": "$70.00",
-   "note": "listed, not purchasable yet (or sold out)",
-   "premium": false,
-   "tags": [
-    "Dune",
-    "Language:English",
-    "Magic",
-    "Magic: The Gathering",
-    "preorder",
-    "preventa-cerrada",
-    "Secret Lair",
-    "status:pre-order"
-   ],
-   "buy_url": "https://www.universetcg.com/products/magic-the-gathering-secret-lair-x-dune-the-deserts-of-arrakis-non-foil-english"
-  },
   {
    "id": "pbandai:op18",
    "game": "One Piece",
