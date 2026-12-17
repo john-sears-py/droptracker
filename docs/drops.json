@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:08:41.825328+00:00",
+ "generated": "2026-12-17T18:26:59.254804+00:00",
  "drops": [
   {
    "id": "pbandai:op18",
@@ -462,6 +462,66 @@
     "mega-evolution"
    ],
    "buy_url": "https://www.universetcg.com/products/pokemon-tcg-mega-greninja-ex-league-battle-deck"
+  },
+  {
+   "id": "pokeguardian:3495201",
+   "game": "Pokemon",
+   "title": "Mega Lucario Z ex Premium Collection Revealed",
+   "url": "https://www.pokeguardian.com/3495201_mega-lucario-z-ex-premium-collection-revealed",
+   "source": "PokeGuardian",
+   "kind": "news",
+   "start": null,
+   "day": "2026-12-17",
+   "price": null,
+   "note": "Fist bumpz?",
+   "premium": true,
+   "tags": [],
+   "buy_url": null
+  },
+  {
+   "id": "pokeguardian:3495264",
+   "game": "Pokemon",
+   "title": "Play! Pok\u00e9mon Prize Pack Series Ten Revealed",
+   "url": "https://www.pokeguardian.com/3495264_play-pokemon-prize-pack-series-ten-revealed",
+   "source": "PokeGuardian",
+   "kind": "news",
+   "start": null,
+   "day": "2026-12-17",
+   "price": null,
+   "note": "More Mega Evolution!",
+   "premium": false,
+   "tags": [],
+   "buy_url": null
+  },
+  {
+   "id": "pokeguardian:3495253",
+   "game": "Pokemon",
+   "title": "Pokemon TCG: Enhanced 2-Pack Blister (Flygon, Goodra & Kommo-o) Revealed",
+   "url": "https://www.pokeguardian.com/3495253_pokemon-tcg-enhanced-2-pack-blister-flygon-goodra-kommo-o-revealed",
+   "source": "PokeGuardian",
+   "kind": "news",
+   "start": null,
+   "day": "2026-12-17",
+   "price": null,
+   "note": "A new Enhanced 2-Pack Blister is coming soon. It features reprints of Flygon, Goodra & Kommo-o from Flowing Fists, Delta Reign and Crimson Invasion",
+   "premium": false,
+   "tags": [],
+   "buy_url": null
+  },
+  {
+   "id": "pokeguardian:3495202",
+   "game": "Pokemon",
+   "title": "Pokemon TCG: Stacking Tin (Q1 2027) Revealed",
+   "url": "https://www.pokeguardian.com/3495202_pokemon-tcg-stacking-tin-q1-2027-revealed",
+   "source": "PokeGuardian",
+   "kind": "news",
+   "start": null,
+   "day": "2026-12-17",
+   "price": null,
+   "note": "Mega stacking!",
+   "premium": false,
+   "tags": [],
+   "buy_url": null
   },
   {
    "id": "onepiece:sleeve047.html",
