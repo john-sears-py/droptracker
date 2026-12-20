@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:46:51.615951+00:00",
+ "generated": "2026-12-20T21:59:58.734710+00:00",
  "drops": [
   {
    "id": "shopify:www.universetcg.com:11763053789525",
@@ -96,21 +96,6 @@
     "ST-03"
    ],
    "buy_url": "https://www.universetcg.com/products/naruto-card-game-beginners-deck-st-03-pre-order-english"
-  },
-  {
-   "id": "rss:Bandai Namco US Shops:50c9c1b1f2be",
-   "game": "One Piece",
-   "title": "ONE PIECE CARD GAME Official Shop and Gashapon Stand Opening December 11, 2026 at Mall of Georgia!",
-   "url": "https://shop.bandainamco-am.com/one-piece-card-game-official-shop-and-gashapon-stand-opening-december-16-2026-at-mall-of-georgia/",
-   "source": "Bandai Namco US Shops",
-   "kind": "news",
-   "start": null,
-   "day": "2026-12-10",
-   "price": null,
-   "note": "",
-   "premium": false,
-   "tags": [],
-   "buy_url": null
   },
   {
    "id": "shopify:www.universetcg.com:11887886532949",
@@ -780,6 +765,7 @@
   }
  ],
  "errors": [
+  "rss Bandai Namco US Shops: ConnectTimeout: HTTPSConnectionPool(host='shop.bandainamco-am.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='shop.bandainamco-am.com', port=443) at 0x7fe7497f2310>, 'Connection to shop.bandainamco-am.com timed o",
   "rss PokeBeach: HTTPError: 500 Server Error: Internal Server Error for url: https://www.pokebeach.com/feed"
  ],
  "timezone": "America/Chicago"
