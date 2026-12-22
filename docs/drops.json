@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:55:50.177407+00:00",
+ "generated": "2026-12-22T17:46:59.247743+00:00",
  "drops": [
   {
    "id": "shopify:www.universetcg.com:11885592281429",
@@ -408,6 +408,78 @@
    "premium": false,
    "tags": [],
    "buy_url": null
+  },
+  {
+   "id": "shopify:www.universetcg.com:11935360811349",
+   "game": "One Piece",
+   "title": "One Piece Card Game Extra Booster EB-07 Booster Box (24 Packs)",
+   "url": "https://www.universetcg.com/products/one-piece-card-game-extra-booster-eb-07-booster-box-24-packs-english",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-22",
+   "price": "$192.00",
+   "note": "open",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "booster",
+    "eb-07",
+    "extra-booster",
+    "high-demand",
+    "Language:English",
+    "One Piece",
+    "one-piece-card-game"
+   ],
+   "buy_url": "https://www.universetcg.com/products/one-piece-card-game-extra-booster-eb-07-booster-box-24-packs-english"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11935361466709",
+   "game": "One Piece",
+   "title": "One Piece Card Game Extra Booster EB-07 Booster Pack",
+   "url": "https://www.universetcg.com/products/one-piece-card-game-extra-booster-eb-07-booster-pack-english",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-22",
+   "price": "$10.00",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "booster",
+    "eb-07",
+    "extra-booster",
+    "Language:English",
+    "One Piece",
+    "one-piece-card-game",
+    "one-piece-english"
+   ],
+   "buy_url": "https://www.universetcg.com/products/one-piece-card-game-extra-booster-eb-07-booster-pack-english"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11935361401173",
+   "game": "One Piece",
+   "title": "One Piece Card Game Extra Booster EB-07 Case (12 Booster Boxes)",
+   "url": "https://www.universetcg.com/products/one-piece-card-game-extra-booster-eb-07-case-12-booster-boxes-english",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-22",
+   "price": "$2,304.00",
+   "note": "open",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "booster",
+    "eb-07",
+    "extra-booster",
+    "high-demand",
+    "Language:English",
+    "One Piece",
+    "one-piece-card-game"
+   ],
+   "buy_url": "https://www.universetcg.com/products/one-piece-card-game-extra-booster-eb-07-case-12-booster-boxes-english"
   },
   {
    "id": "riot:january-merch-store-update:opens",
