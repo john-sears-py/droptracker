@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11885592281429@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [One Piece] Naruto Card Game Beginners Deck [ST-01] (Pre-o
  rder) ($24.90)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11885592314197@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [One Piece] Naruto Card Game Beginners Deck [ST-02] (Pre-o
  rder) ($24.90)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -48,7 +48,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11885592346965@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [One Piece] Naruto Card Game Beginners Deck [ST-03] (Pre-o
  rder) ($24.90)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -67,22 +67,8 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rss:Bandai Namco US Shops:50c9c1b1f2be@droptracker
-DTSTAMP:20261223T025159Z
-SUMMARY:NEWS [One Piece] ONE PIECE CARD GAME Official Shop and Gashapon Sta
- nd Opening December 11\, 2026 at Mall of Georgia!
-DESCRIPTION:Source: Bandai Namco US Shops\nhttps://shop.bandainamco-am.com/
- one-piece-card-game-official-shop-and-gashapon-stand-opening-december-16-2
- 026-at-mall-of-georgia/
-URL:https://shop.bandainamco-am.com/one-piece-card-game-official-shop-and-g
- ashapon-stand-opening-december-16-2026-at-mall-of-georgia/
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11887886532949@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [One Piece] One Piece Card Game Illustration Box Vol.11 (I
  B-11) ($49.90)
 DESCRIPTION:open\nSource: Universe TCG\nhttps://www.universetcg.com/product
@@ -101,7 +87,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11887886860629@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [One Piece] One Piece Card Game Illustration Box Vol.12 (I
  B-12) ($49.90)
 DESCRIPTION:open\nSource: Universe TCG\nhttps://www.universetcg.com/product
@@ -120,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11910745784661@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists 3-Pack Blister ($18.
  00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -140,7 +126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11910745719125@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Booster Bundle (6 pa
  cks) ($35.00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -160,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11910745588053@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Booster Display (36 
  packs) ($216.00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -180,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11910745850197@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Booster Pack ($6.00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
  G\nhttps://www.universetcg.com/products/pokemon-tcg-flowing-fists-booster-
@@ -199,7 +185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11910744998229@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Elite Trainer Box ($
  65.00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -219,7 +205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11910746079573@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [Pokemon] Pokémon TCG: Flowing Fists Sleeved Booster ($6.
  00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -239,7 +225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11910746177877@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [Pokemon] Pokémon TCG: Mega Greninja ex League Battle Dec
  k ($40.00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -259,7 +245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokeguardian:3495201@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:NEWS [Pokemon] Mega Lucario Z ex Premium Collection Revealed
 DESCRIPTION:Fist bumpz?\nSource: PokeGuardian\nhttps://www.pokeguardian.com
  /3495201_mega-lucario-z-ex-premium-collection-revealed
@@ -271,7 +257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokeguardian:3495264@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:NEWS [Pokemon] Play! Pokémon Prize Pack Series Ten Revealed
 DESCRIPTION:More Mega Evolution!\nSource: PokeGuardian\nhttps://www.pokegua
  rdian.com/3495264_play-pokemon-prize-pack-series-ten-revealed
@@ -283,7 +269,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokeguardian:3495253@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:NEWS [Pokemon] Pokemon TCG: Enhanced 2-Pack Blister (Flygon\, Goodr
  a & Kommo-o) Revealed
 DESCRIPTION:A new Enhanced 2-Pack Blister is coming soon. It features repri
@@ -298,7 +284,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokeguardian:3495202@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:NEWS [Pokemon] Pokemon TCG: Stacking Tin (Q1 2027) Revealed
 DESCRIPTION:Mega stacking!\nSource: PokeGuardian\nhttps://www.pokeguardian.
  com/3495202_pokemon-tcg-stacking-tin-q1-2027-revealed
@@ -310,7 +296,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:sleeve047.html@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:RELEASE [One Piece] OFFICIAL CARD SLEEVES 17 (USD $10.00)
 DESCRIPTION:delivers December 18\, 2026\nSource: onepiece-cardgame.com\nhtt
  ps://en.onepiece-cardgame.com/products/sleeve047.html
@@ -326,7 +312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:st38.html@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:RELEASE [One Piece] STARTER DECK -Baroque Works-  [ST-38] (USD $16.
  99)
 DESCRIPTION:delivers December 18\, 2026\nSource: onepiece-cardgame.com\nhtt
@@ -344,7 +330,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:st37.html@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:RELEASE [One Piece] STARTER DECK -The Desert Princess and the Pirat
  es- [ST-37] (MSRP)
 DESCRIPTION:delivers December 18\, 2026\nSource: onepiece-cardgame.com\nhtt
@@ -362,7 +348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11935360811349@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [One Piece] One Piece Card Game Extra Booster EB-07 Booste
  r Box (24 Packs) ($192.00)
 DESCRIPTION:open\nSource: Universe TCG\nhttps://www.universetcg.com/product
@@ -381,7 +367,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11935361466709@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [One Piece] One Piece Card Game Extra Booster EB-07 Booste
  r Pack ($10.00)
 DESCRIPTION:listed\, not purchasable yet (or sold out)\nSource: Universe TC
@@ -401,7 +387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shopify:www.universetcg.com:11935361401173@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:PREORDER [One Piece] One Piece Card Game Extra Booster EB-07 Case (
  12 Booster Boxes) ($2\,304.00)
 DESCRIPTION:open\nSource: Universe TCG\nhttps://www.universetcg.com/product
@@ -420,7 +406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:riot:january-merch-store-update:opens@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:LOTTERY [Riftbound] Riot drawing sign-up opens: January Merch Store
   Update
 DESCRIPTION:Sign-up closes 2027-01-08\; drawing starts 2026-01-11\; winners
@@ -440,7 +426,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:riot:january-merch-store-update:closes@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:LOTTERY [Riftbound] LAST DAY to sign up: January Merch Store Update
 DESCRIPTION:Source: playriftbound.com\nhttps://playriftbound.com/en-us/news
  /announcements/january-merch-store-update
@@ -458,7 +444,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:eb06.html@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:RELEASE [One Piece] EXTRA BOOSTER -EAST BLUE- [EB-06] (USD $4.99 pe
  r pack)
 DESCRIPTION:delivers January 29\, 2027 *Tournament Legal after 7 days.\nSou
@@ -477,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:op19.html@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:RELEASE [One Piece] BOOSTER PACK -COME IN\, WORLD- [OP-19] (USD $4.
  99 per pack)
 DESCRIPTION:delivers March 5\, 2027\nSource: onepiece-cardgame.com\nhttps:/
@@ -495,7 +481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:onepiece:peb01.html@droptracker
-DTSTAMP:20261223T025159Z
+DTSTAMP:20261223T092011Z
 SUMMARY:RELEASE [One Piece] PREMIUM EXTRA BOOSTER -THE DRAWING OF YOUR DREA
  MS- [PEB-01] (USD $7.99 per pack)
 DESCRIPTION:delivers April 23\, 2027 *Tournament Legal after 7 days.\nSourc
