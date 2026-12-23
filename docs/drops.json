@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T09:20:11.738712+00:00",
+ "generated": "2026-12-23T16:43:41.944524+00:00",
  "drops": [
   {
    "id": "shopify:www.universetcg.com:11885592281429",
@@ -813,7 +813,7 @@
   }
  ],
  "errors": [
-  "rss Bandai Namco US Shops: ConnectTimeout: HTTPSConnectionPool(host='shop.bandainamco-am.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='shop.bandainamco-am.com', port=443) at 0x7fe210532b10>, 'Connection to shop.bandainamco-am.com timed o",
+  "rss Bandai Namco US Shops: ConnectTimeout: HTTPSConnectionPool(host='shop.bandainamco-am.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='shop.bandainamco-am.com', port=443) at 0x7f820053a6d0>, 'Connection to shop.bandainamco-am.com timed o",
   "rss PokeBeach: HTTPError: 500 Server Error: Internal Server Error for url: https://www.pokebeach.com/feed"
  ],
  "timezone": "America/Chicago"
