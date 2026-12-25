@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:04:06.922279+00:00",
+ "generated": "2026-12-25T01:20:54.661462+00:00",
  "drops": [
   {
    "id": "shopify:www.universetcg.com:11885592281429",
@@ -482,36 +482,6 @@
    "buy_url": "https://www.universetcg.com/products/one-piece-card-game-extra-booster-eb-07-case-12-booster-boxes-english"
   },
   {
-   "id": "riot:january-merch-store-update:opens",
-   "game": "Riftbound",
-   "title": "Riot drawing sign-up opens: January Merch Store Update",
-   "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
-   "source": "playriftbound.com",
-   "kind": "lottery",
-   "start": "2027-01-06T17:00:00+00:00",
-   "day": null,
-   "price": null,
-   "note": "Sign-up closes 2027-01-08; drawing starts 2026-01-11; winners get 24h to check out; needs a Riot account and riotgames.com email not in spam",
-   "premium": true,
-   "tags": [],
-   "buy_url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update"
-  },
-  {
-   "id": "riot:january-merch-store-update:closes",
-   "game": "Riftbound",
-   "title": "LAST DAY to sign up: January Merch Store Update",
-   "url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update",
-   "source": "playriftbound.com",
-   "kind": "lottery",
-   "start": null,
-   "day": "2027-01-08",
-   "price": null,
-   "note": "",
-   "premium": true,
-   "tags": [],
-   "buy_url": "https://playriftbound.com/en-us/news/announcements/january-merch-store-update"
-  },
-  {
    "id": "onepiece:eb06.html",
    "game": "One Piece",
    "title": "EXTRA BOOSTER -EAST BLUE- [EB-06]",
@@ -828,6 +798,7 @@
   }
  ],
  "errors": [
+  "premium bandai US: HTTPError: 403 Client Error: Forbidden for url: https://p-bandai.com/us/sitemap-content_1.xml",
   "rss PokeBeach: HTTPError: 500 Server Error: Internal Server Error for url: https://www.pokebeach.com/feed"
  ],
  "timezone": "America/Chicago"
