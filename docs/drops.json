@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:49:14.560710+00:00",
+ "generated": "2026-12-29T19:21:07.419109+00:00",
  "drops": [
   {
    "id": "shopify:www.universetcg.com:11885592281429",
@@ -72,6 +72,21 @@
     "ST-03"
    ],
    "buy_url": "https://www.universetcg.com/products/naruto-card-game-beginners-deck-st-03-pre-order-english"
+  },
+  {
+   "id": "rss:Bandai Namco US Shops:50c9c1b1f2be",
+   "game": "One Piece",
+   "title": "ONE PIECE CARD GAME Official Shop and Gashapon Stand Opening December 11, 2026 at Mall of Georgia!",
+   "url": "https://shop.bandainamco-am.com/one-piece-card-game-official-shop-and-gashapon-stand-opening-december-16-2026-at-mall-of-georgia/",
+   "source": "Bandai Namco US Shops",
+   "kind": "news",
+   "start": null,
+   "day": "2026-12-10",
+   "price": null,
+   "note": "",
+   "premium": false,
+   "tags": [],
+   "buy_url": null
   },
   {
    "id": "shopify:www.universetcg.com:11887886532949",
@@ -407,6 +422,54 @@
    "buy_url": "https://www.universetcg.com/products/one-piece-card-game-extra-booster-eb-07-case-12-booster-boxes-english"
   },
   {
+   "id": "shopify:www.universetcg.com:11957957460309",
+   "game": "One Piece",
+   "title": "Gundam Card Game \u2013 Starter Deck [ST16]",
+   "url": "https://www.universetcg.com/products/gundam-card-game-st16-starter-deck",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-29",
+   "price": "$21.90",
+   "note": "listed, not purchasable yet (or sold out)",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "English",
+    "Gundam",
+    "gundam-card-game",
+    "gundam-newtype-resonance",
+    "gundam-st16",
+    "Language:English",
+    "preorder"
+   ],
+   "buy_url": "https://www.universetcg.com/products/gundam-card-game-st16-starter-deck"
+  },
+  {
+   "id": "shopify:www.universetcg.com:11957957362005",
+   "game": "One Piece",
+   "title": "Gundam Card Game \u2013 Starter Deck [ST16] Display (6 Decks)",
+   "url": "https://www.universetcg.com/products/gundam-card-game-st16-starter-deck-display-6-decks",
+   "source": "Universe TCG",
+   "kind": "preorder",
+   "start": null,
+   "day": "2026-12-29",
+   "price": "$130.00",
+   "note": "open",
+   "premium": false,
+   "tags": [
+    "bandai",
+    "display",
+    "English",
+    "Gundam",
+    "gundam-card-game",
+    "gundam-newtype-resonance",
+    "gundam-st16",
+    "Language:English"
+   ],
+   "buy_url": "https://www.universetcg.com/products/gundam-card-game-st16-starter-deck-display-6-decks"
+  },
+  {
    "id": "onepiece:eb06.html",
    "game": "One Piece",
    "title": "EXTRA BOOSTER -EAST BLUE- [EB-06]",
@@ -723,7 +786,6 @@
   }
  ],
  "errors": [
-  "rss Bandai Namco US Shops: ConnectTimeout: HTTPSConnectionPool(host='shop.bandainamco-am.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='shop.bandainamco-am.com', port=443) at 0x7f78b3546410>, 'Connection to shop.bandainamco-am.com timed o",
   "rss PokeBeach: HTTPError: 500 Server Error: Internal Server Error for url: https://www.pokebeach.com/feed"
  ],
  "timezone": "America/Chicago"
